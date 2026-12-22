@@ -1,0 +1,14 @@
+torch
+transformers
+sentence-transformers
+faiss-cpu
+numpy
+pandas
+scikit-learn
+datasets
+joblib
+pymupdf
+python-docx
+gradio
+matplotlib
+pytest
